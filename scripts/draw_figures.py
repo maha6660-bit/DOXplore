@@ -1,4 +1,4 @@
-"""Recreate the four report PNGs from the results of run_all.py.
+"""Recreate the four repository PNGs from the results of run_all.py.
 
 All plotted measurements and memberships are read from CSV. Text in the
 interpretation panel of Figure 3 is the report authors' interpretation.
@@ -93,9 +93,9 @@ def done(i):
         )
         if not identical:
             raise ValueError(
-                f"Figure {i} differs from the reference pixels. Check the rendering environment and compare the output CSVs."
+                f"Repository plot {i} differs from the reference pixels. Check the rendering environment and compare the output CSVs."
             )
-        print(f"Figure {i}: all pixels match the report PNG.")
+        print(f"Repository plot {i}: all pixels match the archived PNG.")
 
 
 def rows(data, y, dh, edges, align, sz=12):
