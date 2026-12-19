@@ -26,12 +26,27 @@ def verify(manifest):
     print(f"Verified {len(lines)} files against {manifest}.", flush=True)
 
 
+def verify_pdfs(paths):
+    """Identify the two approved exports without requiring a PDF reader or the source DOCX."""
+    expected = (
+        ("report", "83bf8c54628d4e8df1460fd0509e4348c0f570b52e4747d2b41d56e195dc08c9"),
+        ("supplement", "d90b684e45e1d0fc9c1a00462a3158f39846ed3961f154194e2fb6d2dce59652"),
+    )
+    for path, (label, checksum) in zip(paths, expected):
+        if hashlib.sha256(path.read_bytes()).hexdigest() != checksum:
+            raise ValueError(
+                f"The {label} PDF differs from the approved export. Check file order or "
+                "re-exporting. Omit --pdf to run the calculations independently."
+            )
+    print("PDF check passed: both files match the approved exports.", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--figures",
         action="store_true",
-        help="Recreate all four PNGs and compare pixels. Requires requirements.txt.",
+        help="Recreate the four repository plots and compare pixels. Requires requirements.txt.",
     )
     parser.add_argument(
         "--word",
@@ -39,6 +54,13 @@ def main():
         type=Path,
         metavar=("REPORT.docx", "SUPPLEMENT.docx"),
         help="Also compare against the supplied Word files.",
+    )
+    parser.add_argument(
+        "--pdf",
+        nargs=2,
+        type=Path,
+        metavar=("REPORT.pdf", "SUPPLEMENT.pdf"),
+        help="Also check the exact two submission PDFs by SHA-256.",
     )
     args = parser.parse_args()
     if sys.version_info < (3, 9) or not __debug__ or sys.flags.optimize:
@@ -52,6 +74,8 @@ def main():
                     "For --figures, install requirements.txt in a Python 3.12 environment, or omit this flag."
                 )
     verify("INPUTS.sha256")
+    if args.pdf:
+        verify_pdfs(args.pdf)
     print("\n1. Structures and archived identifiers", flush=True)
     run("structures/run.py")
     print("\n2. Supplement, pharmacokinetic predictions and experimental comparisons", flush=True)
@@ -66,11 +90,11 @@ def main():
     run("figure_checks/check.py")
     print("\n4. Supporting calculations in the report", flush=True)
     run("report_calculations.py")
-    print("\n5. Compare with the report and reference files", flush=True)
+    print("\n5. Check reported values and compare with reference files", flush=True)
     run("tests/check_report.py")
     verify("RESULTS.sha256")
     if args.figures:
-        print("\n6. Recreate the report figures in results/figures", flush=True)
+        print("\n6. Recreate the repository plots in results/figures", flush=True)
         run("scripts/draw_figures.py")
     print("\nPASS | DOXplore offline analysis reproduced.")
 
