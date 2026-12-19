@@ -1,0 +1,4 @@
+# Preserve exact source bytes, including original line endings in archived exports.
+* -text
+*.png binary
+*.jpeg binary
