@@ -64,11 +64,13 @@ def main():
     run("scripts/profiles.py")
     print("\n3. Platform agreement and DOX-2 target lists", flush=True)
     run("figure_checks/check.py")
-    print("\n4. Compare with the report and reference files", flush=True)
+    print("\n4. Supporting calculations in the report", flush=True)
+    run("report_calculations.py")
+    print("\n5. Compare with the report and reference files", flush=True)
     run("tests/check_report.py")
     verify("RESULTS.sha256")
     if args.figures:
-        print("\n5. Recreate the report figures in results/figures", flush=True)
+        print("\n6. Recreate the report figures in results/figures", flush=True)
         run("scripts/draw_figures.py")
     print("\nPASS | DOXplore offline analysis reproduced.")
 

@@ -1,0 +1,105 @@
+Section,Calculation,Comparison,Result,Unit,How calculated,Source
+3.2,Consensus log P increase,Derivatives vs DOX,1.4 to 1.9,log units,1.87 and 2.33 minus 0.48,Table S1
+3.2,SwissADME log P spread,DOX,4.47,log units,max 2.37 minus min -2.1 of 5,Table S1
+3.2,SwissADME log P spread,DOX-1,5.98,log units,max 4.02 minus min -1.96 of 5,Table S1
+3.2,SwissADME log P spread,DOX-2,6.88,log units,max 4.93 minus min -1.95 of 5,Table S1
+3.2,pkCSM Volume of distribution,DOX,0.18923,L/kg,10^(-0.723),S4-S6
+3.2,ADMETlab VDss (L/kg) / pkCSM VDss (human),DOX,181.162,fold,34.282 / 10^(-0.723),S4-S9
+3.2,pkCSM Volume of distribution,DOX-1,0.03784,L/kg,10^(-1.422),S4-S6
+3.2,ADMETlab VDss (L/kg) / pkCSM VDss (human),DOX-1,873.369,fold,33.052 / 10^(-1.422),S4-S9
+3.2,pkCSM Volume of distribution,DOX-2,0.04246,L/kg,10^(-1.372),S4-S6
+3.2,ADMETlab VDss (L/kg) / pkCSM VDss (human),DOX-2,108.756,fold,4.618 / 10^(-1.372),S4-S9
+3.2,Distribution ratio range,All three,109 to 873,fold,Min to max of unrounded ratios,S4-S9
+3.2,pkCSM Total clearance,DOX,9.572,mL/min/kg,10^(0.981),S4-S6
+3.2,ADMETlab CL plasma / pkCSM Total Clearance,DOX,1.488,fold,14.244 / 10^(0.981),S4-S9
+3.2,pkCSM Total clearance,DOX-1,0.294,mL/min/kg,10^(-0.531),S4-S6
+3.2,ADMETlab CL plasma / pkCSM Total Clearance,DOX-1,26.025,fold,7.663 / 10^(-0.531),S4-S9
+3.2,pkCSM Total clearance,DOX-2,0.286,mL/min/kg,10^(-0.543),S4-S6
+3.2,ADMETlab CL plasma / pkCSM Total Clearance,DOX-2,36.524,fold,10.461 / 10^(-0.543),S4-S9
+3.2,Plasma / total clearance range,Derivatives only,26 to 37,fold,Min to max of unrounded ratios,S4-S9
+3.2,pkCSM Chronic oral rat LOAEL,DOX,135.8,mg/kg/day,10^(2.133),S4-S6
+3.2,pkCSM Chronic oral rat LOAEL,DOX-1,167.5,mg/kg/day,10^(2.224),S4-S6
+3.2,pkCSM Chronic oral rat LOAEL,DOX-2,254.7,mg/kg/day,10^(2.406),S4-S6
+3.2,pkCSM Human maximum tolerated dose,DOX,0.82,mg/kg/day,10^(-0.084),S4-S6
+3.2,pkCSM Human maximum tolerated dose,DOX-1,0.49,mg/kg/day,10^(-0.309),S4-S6
+3.2,pkCSM Human maximum tolerated dose,DOX-2,0.50,mg/kg/day,10^(-0.299),S4-S6
+3.2,Predicted half-life,All three,3.5 to 4.2,h,"Min to max of 3.774, 4.196, 3.526",S7-S9
+3.2,General hERG score,All three,0.133 to 0.169,score,"Min to max of 0.169, 0.133, 0.153",S7-S9
+3.2,"Ames, liver and skin scores",All three,9 of 9,scores >0.99,Minimum 0.992,S7-S9
+3.2,Absolute toxicity change >0.05,DOX-2 vs DOX,5 of 20,scores,5 lower and 0 higher,S7-S9
+3.3,SwissADME panel,DOX-1 vs DOX-2,6 of 7,matches,Identical classifications among reported pairs,Primary calls
+3.3,pkCSM panel,DOX-1 vs DOX-2,13 of 13,matches,Identical classifications among reported pairs,Primary calls
+3.3,ADMETlab panel,DOX-1 vs DOX-2,13 of 13,matches,Identical classifications among reported pairs,Primary calls
+3.3,pkCSM full binary output,DOX-1 vs DOX-2,16 of 16,matches,Identical classifications among reported pairs,S4-S6
+3.3,HSF IC50,DOX-2 / DOX-1,>34,fold,">200 / 5.86, lower bound rounded down",Karwt et al. Table 1
+3.4,HSF IC50,DOX-2 / DOX,>178,fold,">200 / 1.12, lower bound rounded down",Karwt et al. Table 1
+4.1,HSF/MCF-7 published SI,DOX-2 / DOX-1,>78,fold,">260 / 3.32, lower bound rounded down",Karwt et al. Table 1
+3.2,hERG Blockers,DOX-2 minus DOX,-0.016,score change,0.153 minus 0.169,S7-S9
+3.2,hERG Blockers (10um),DOX-2 minus DOX,-0.121,score change,0.138 minus 0.259,S7-S9
+3.2,DILI,DOX-2 minus DOX,0.002,score change,1.0 minus 0.998,S7-S9
+3.2,AMES Toxicity,DOX-2 minus DOX,0.003,score change,0.997 minus 0.994,S7-S9
+3.2,Rat Oral Acute Toxicity,DOX-2 minus DOX,0.021,score change,0.961 minus 0.94,S7-S9
+3.2,FDAMDD,DOX-2 minus DOX,-0.001,score change,0.997 minus 0.998,S7-S9
+3.2,Skin Sensitization,DOX-2 minus DOX,-0.002,score change,0.998 minus 1.0,S7-S9
+3.2,Carcinogenicity,DOX-2 minus DOX,0.022,score change,0.998 minus 0.976,S7-S9
+3.2,Eye Corrosion,DOX-2 minus DOX,0.000,score change,0.0 minus 0.0,S7-S9
+3.2,Eye Irritation,DOX-2 minus DOX,-0.002,score change,0.0 minus 0.002,S7-S9
+3.2,Respiratory,DOX-2 minus DOX,0.011,score change,0.986 minus 0.975,S7-S9
+3.2,Human Hepatotoxicity,DOX-2 minus DOX,0.006,score change,0.998 minus 0.992,S7-S9
+3.2,Drug-induced Nephrotoxicity,DOX-2 minus DOX,-0.080,score change,0.91 minus 0.99,S7-S9
+3.2,Drug-induced Neurotoxicity,DOX-2 minus DOX,-0.569,score change,0.072 minus 0.641,S7-S9
+3.2,Ototoxicity,DOX-2 minus DOX,0.006,score change,0.995 minus 0.989,S7-S9
+3.2,Hematotoxicity,DOX-2 minus DOX,-0.052,score change,0.866 minus 0.918,S7-S9
+3.2,Genotoxicity,DOX-2 minus DOX,0.000,score change,1.0 minus 1.0,S7-S9
+3.2,RPMI-8226 Immunitoxicity,DOX-2 minus DOX,-0.247,score change,0.627 minus 0.874,S7-S9
+3.2,A549 Cytotoxicity,DOX-2 minus DOX,-0.001,score change,0.999 minus 1.0,S7-S9
+3.2,Hek293 Cytotoxicity,DOX-2 minus DOX,0.006,score change,0.977 minus 0.971,S7-S9
+3.3,BBB penetration,SwissADME panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP1A2 inhibition,SwissADME panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP2C19 inhibition,SwissADME panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP2C9 inhibition,SwissADME panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP2D6 inhibition,SwissADME panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,P-glycoprotein substrate,SwissADME panel,Different,binary call,"DOX-1 No, DOX-2 Yes",Primary calls
+3.3,CYP3A4 inhibition,SwissADME panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,BBB penetration,pkCSM panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP1A2 inhibition,pkCSM panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP2C19 inhibition,pkCSM panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP2C9 inhibition,pkCSM panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP2D6 inhibition,pkCSM panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,P-glycoprotein substrate,pkCSM panel,Match,binary call,"DOX-1 Yes, DOX-2 Yes",Primary calls
+3.3,CYP3A4 inhibition,pkCSM panel,Match,binary call,"DOX-1 Yes, DOX-2 Yes",Primary calls
+3.3,P-glycoprotein inhibition,pkCSM panel,Match,binary call,"DOX-1 Yes, DOX-2 Yes",Primary calls
+3.3,CYP3A4 substrate,pkCSM panel,Match,binary call,"DOX-1 Yes, DOX-2 Yes",Primary calls
+3.3,hERG blockade,pkCSM panel,Match,binary call,"DOX-1 Yes, DOX-2 Yes",Primary calls
+3.3,Ames mutagenicity,pkCSM panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,Hepatotoxicity,pkCSM panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,Skin sensitisation,pkCSM panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,BBB penetration,ADMETlab panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP1A2 inhibition,ADMETlab panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP2C19 inhibition,ADMETlab panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP2C9 inhibition,ADMETlab panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP2D6 inhibition,ADMETlab panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,P-glycoprotein substrate,ADMETlab panel,Match,binary call,"DOX-1 Yes, DOX-2 Yes",Primary calls
+3.3,CYP3A4 inhibition,ADMETlab panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,P-glycoprotein inhibition,ADMETlab panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,CYP3A4 substrate,ADMETlab panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,hERG blockade,ADMETlab panel,Match,binary call,"DOX-1 No, DOX-2 No",Primary calls
+3.3,Ames mutagenicity,ADMETlab panel,Match,binary call,"DOX-1 Yes, DOX-2 Yes",Primary calls
+3.3,Hepatotoxicity,ADMETlab panel,Match,binary call,"DOX-1 Yes, DOX-2 Yes",Primary calls
+3.3,Skin sensitisation,ADMETlab panel,Match,binary call,"DOX-1 Yes, DOX-2 Yes",Primary calls
+3.3,P-glycoprotein substrate,pkCSM full binary output,Match,binary call,"DOX-1 Yes, DOX-2 Yes",S4-S6
+3.3,P-glycoprotein I inhibitor,pkCSM full binary output,Match,binary call,"DOX-1 Yes, DOX-2 Yes",S4-S6
+3.3,P-glycoprotein II inhibitor,pkCSM full binary output,Match,binary call,"DOX-1 Yes, DOX-2 Yes",S4-S6
+3.3,CYP2D6 substrate,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
+3.3,CYP3A4 substrate,pkCSM full binary output,Match,binary call,"DOX-1 Yes, DOX-2 Yes",S4-S6
+3.3,CYP1A2 inhibitor,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
+3.3,CYP2C19 inhibitor,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
+3.3,CYP2C9 inhibitor,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
+3.3,CYP2D6 inhibitor,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
+3.3,CYP3A4 inhibitor,pkCSM full binary output,Match,binary call,"DOX-1 Yes, DOX-2 Yes",S4-S6
+3.3,Renal OCT2 substrate,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
+3.3,AMES toxicity,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
+3.3,hERG I inhibitor,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
+3.3,hERG II inhibitor,pkCSM full binary output,Match,binary call,"DOX-1 Yes, DOX-2 Yes",S4-S6
+3.3,Hepatotoxicity,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
+3.3,Skin Sensitisation,pkCSM full binary output,Match,binary call,"DOX-1 No, DOX-2 No",S4-S6
