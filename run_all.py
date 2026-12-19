@@ -28,12 +28,20 @@ def verify(manifest):
 
 def verify_pdfs(paths):
     """Identify the two approved exports without requiring a PDF reader or the source DOCX."""
-    expected = (
-        ("report", "83bf8c54628d4e8df1460fd0509e4348c0f570b52e4747d2b41d56e195dc08c9"),
-        ("supplement", "d90b684e45e1d0fc9c1a00462a3158f39846ed3961f154194e2fb6d2dce59652"),
-    )
-    for path, (label, checksum) in zip(paths, expected):
-        if hashlib.sha256(path.read_bytes()).hexdigest() != checksum:
+    # Allow the original exports and the two matching copies downloaded from Library.
+    # Each entry is a full-file SHA-256. A different export or annotation will fail.
+    expected = {
+        "report": {
+            "83bf8c54628d4e8df1460fd0509e4348c0f570b52e4747d2b41d56e195dc08c9",
+            "296169944016d2e6d59a5027cddd8d64e08b98b3d5970bb039aa6339881dc66a",
+        },
+        "supplement": {
+            "d90b684e45e1d0fc9c1a00462a3158f39846ed3961f154194e2fb6d2dce59652",
+            "7d63bd5d2b14cba0bec9ad5e584c0d1c1b03f865e9891ffffcdf82cc53a14ff8",
+        },
+    }
+    for path, (label, checksums) in zip(paths, expected.items()):
+        if hashlib.sha256(path.read_bytes()).hexdigest() not in checksums:
             raise ValueError(
                 f"The {label} PDF differs from the approved export. Check file order or "
                 "re-exporting. Omit --pdf to run the calculations independently."
