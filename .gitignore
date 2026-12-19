@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.ruff_cache/
+results/figures/
+extracted_tables/
