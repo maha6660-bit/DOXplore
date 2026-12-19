@@ -1,0 +1,24 @@
+source,field,compound,smiles
+Report DOXplore.docx,SMILES section,DOX,C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O
+Report DOXplore.docx,SMILES section,DOX-1,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+Report DOXplore.docx,SMILES section,DOX-2,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)/C=C/c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+Handover table,canonical_SMILES,DOX,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1
+Handover table,canonical_SMILES,DOX-1,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+Handover table,canonical_SMILES,DOX-2,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)/C=C/c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+pkCSM handover,SMILES row,DOX,C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O
+pkCSM handover,SMILES row,DOX-1,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+pkCSM handover,SMILES row,DOX-2,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)/C=C/c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+SwissADME handover,Canonical SMILES,DOX,OCC(=O)[C@@]1(O)C[C@H](O[C@H]2C[C@H](N)[C@@H]([C@@H](O2)C)O)c2c(C1)c(O)c1c(c2O)C(=O)c2c(C1=O)cccc2OC
+SwissADME handover,Canonical SMILES,DOX-1,OCC(=O)[C@@]1(O)C[C@H](O[C@@H]2O[C@@H](C)[C@H]([C@H](C2)NC(=O)c2cnc(c3c2COC(O3)(C)C)C)O)c2c(C1)c(O)c1c(c2O)C(=O)c2c(C1=O)cccc2OC
+SwissADME handover,Canonical SMILES,DOX-2,OCC(=O)[C@@]1(O)C[C@H](O[C@@H]2O[C@@H](C)[C@H]([C@H](C2)NC(=O)/C=C/c2cnc(c3c2COC(O3)(C)C)C)O)c2c(C1)c(O)c1c(c2O)C(=O)c2c(C1=O)cccc2OC
+SwissADME 2026-12-02,Canonical SMILES,DOX,OCC(=O)[C@@]1(O)C[C@H](O[C@H]2C[C@H](N)[C@@H]([C@@H](O2)C)O)c2c(C1)c(O)c1c(c2O)C(=O)c2c(C1=O)cccc2OC
+SwissADME 2026-12-02,Canonical SMILES,DOX-1,OCC(=O)[C@@]1(O)C[C@H](O[C@@H]2O[C@@H](C)[C@H]([C@H](C2)NC(=O)c2cnc(c3c2COC(O3)(C)C)C)O)c2c(C1)c(O)c1c(c2O)C(=O)c2c(C1=O)cccc2OC
+SwissADME 2026-12-02,Canonical SMILES,DOX-2,OCC(=O)[C@@]1(O)C[C@H](O[C@@H]2O[C@@H](C)[C@H]([C@H](C2)NC(=O)/C=C/c2cnc(c3c2COC(O3)(C)C)C)O)c2c(C1)c(O)c1c(c2O)C(=O)c2c(C1=O)cccc2OC
+ADMETlab 3.0 2026-12-06,raw_smiles,DOX,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1
+ADMETlab 3.0 2026-12-06,raw_smiles,DOX-1,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+ADMETlab 3.0 2026-12-06,raw_smiles,DOX-2,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)/C=C/c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+ADMETlab 3.0 2026-12-06,smiles,DOX,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](N)[C@H](O)[C@H](C)O1
+ADMETlab 3.0 2026-12-06,smiles,DOX-1,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+ADMETlab 3.0 2026-12-06,smiles,DOX-2,COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)C[C@@](O)(C(=O)CO)C[C@@H]3O[C@H]1C[C@H](NC(=O)/C=C/c2cnc(C)c3c2COC(C)(C)O3)[C@H](O)[C@H](C)O1
+PubChem CID 31703,Public reference,DOX,C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](CC3=C2C(=C4C(=C3O)C(=O)C5=C(C4=O)C(=CC=C5)OC)O)(C(=O)CO)O)N)O
+"RCSB DM2, OpenEye 1.5.0",Public reference,DOX,C[C@H]1[C@H]([C@H](C[C@@H](O1)O[C@H]2C[C@@](Cc3c2c(c4c(c3O)C(=O)c5cccc(c5C4=O)OC)O)(C(=O)CO)O)N)O

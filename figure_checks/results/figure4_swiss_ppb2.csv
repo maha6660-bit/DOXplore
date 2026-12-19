@@ -1,0 +1,11 @@
+Symbol,ChEMBL ID,S10 row,S10 name,S12 rank,S12 name,Retained by S11
+HDAC1,CHEMBL325,4,Histone deacetylase 1,19,Histone deacetylase 1,0
+CHRM1,CHEMBL216,9,Muscarinic acetylcholine receptor M1,4,Muscarinic acetylcholine receptor M1,0
+MMP2,CHEMBL333,10,72 kDa type IV collagenase,1,Matrix metalloproteinase-2,0
+ABCB1,CHEMBL4302,11,ATP-dependent translocase ABCB1,2,P-glycoprotein 1,0
+ERBB2,CHEMBL1824,13,Receptor tyrosine-protein kinase erbB-2,9,Receptor protein-tyrosine kinase erbB-2,0
+AURKA,CHEMBL4722,14,Aurora kinase A,3,Serine/threonine-protein kinase Aurora-A,0
+ACHE,CHEMBL220,26,Acetylcholinesterase,18,Acetylcholinesterase,0
+BCHE,CHEMBL1914,49,Cholinesterase,12,Butyrylcholinesterase,0
+HCRTR1,CHEMBL5113,57,Orexin/Hypocretin receptor type 1,11,Orexin receptor 1,0
+KCNH2,CHEMBL240,85,Voltage-gated inwardly rectifying potassium channel KCNH2,16,HERG,0

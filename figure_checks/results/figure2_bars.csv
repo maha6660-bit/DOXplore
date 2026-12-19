@@ -1,0 +1,27 @@
+hERG rule,Group,Endpoint,DOX,DOX-1,DOX-2,Agreements of 3
+I or II,ADME,BBB penetration,1,1,1,3
+I or II,ADME,CYP1A2 inhibition,1,1,1,3
+I or II,ADME,CYP2C19 inhibition,1,1,1,3
+I or II,ADME,CYP2C9 inhibition,1,1,1,3
+I or II,ADME,CYP2D6 inhibition,1,1,1,3
+I or II,ADME,P-glycoprotein substrate,1,0,1,2
+I or II,ADME,CYP3A4 inhibition,1,0,0,1
+I or II,ADME,P-glycoprotein inhibition,0,0,0,0
+I or II,ADME,CYP3A4 substrate,0,0,0,0
+I or II,Toxicity,hERG blockade,0,0,0,0
+I or II,Toxicity,Ames mutagenicity,0,0,0,0
+I or II,Toxicity,Hepatotoxicity,0,0,0,0
+I or II,Toxicity,Skin sensitisation,0,0,0,0
+I only,ADME,BBB penetration,1,1,1,3
+I only,ADME,CYP1A2 inhibition,1,1,1,3
+I only,ADME,CYP2C19 inhibition,1,1,1,3
+I only,ADME,CYP2C9 inhibition,1,1,1,3
+I only,ADME,CYP2D6 inhibition,1,1,1,3
+I only,ADME,P-glycoprotein substrate,1,0,1,2
+I only,ADME,CYP3A4 inhibition,1,0,0,1
+I only,ADME,P-glycoprotein inhibition,0,0,0,0
+I only,ADME,CYP3A4 substrate,0,0,0,0
+I only,Toxicity,hERG blockade,1,1,1,3
+I only,Toxicity,Ames mutagenicity,0,0,0,0
+I only,Toxicity,Hepatotoxicity,0,0,0,0
+I only,Toxicity,Skin sensitisation,0,0,0,0

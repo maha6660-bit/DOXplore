@@ -1,0 +1,4 @@
+measure,units,DOX,DOX-1,DOX-2,Source,Location
+HSF IC50,micromolar,1.12,5.86,>200,https://doi.org/10.3390/life14030282,Table 1 - HSF - MTS 72 h
+MCF-7 IC50,micromolar,0.09,1.88,0.77,https://doi.org/10.3390/life14030282,Table 1 - MCF-7 - MTS 72 h
+HSF/MCF-7 published SI,ratio,16.45,3.32,>260,https://doi.org/10.3390/life14030282,Table 1 - IC50 HSF / IC50 MCF-7

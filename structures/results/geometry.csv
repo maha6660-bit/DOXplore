@@ -1,0 +1,4 @@
+compound,formula,heavy_atoms,heavy_bonds,matched_stereocentres,sdf_atom_ids_1_based_in_smiles_order,linker_alkene,linker_angle_degrees,status
+DOX,C27H29NO11,39,43,6,2 3 4 6 9 11,n/a,,PASS
+DOX-1,C38H40N2O14,54,60,6,22 29 31 33 50 52,n/a,,PASS
+DOX-2,C40H42N2O14,56,62,6,22 29 31 33 52 54,E,179.173,PASS

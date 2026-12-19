@@ -1,0 +1,6 @@
+Platform,Property,DOX-1 minus DOX,DOX-2 minus DOX,DOX-2 minus DOX-1,Range across all three
+SwissADME,ESOL Log S,-1.94,-2.30,-0.36,2.30
+pkCSM,Water solubility,0.043,0.030,-0.013,0.043
+ADMETlab 3.0,logS,-1.865,-2.288,-0.423,2.288
+SwissADME,Consensus Log P,1.39,1.85,0.46,1.85
+SwissADME,TPSA (Å²),34.43,34.43,0.0,34.43

@@ -1,0 +1,14 @@
+group,endpoint,SwissADME DOX,SwissADME DOX-1,SwissADME DOX-2,pkCSM DOX,pkCSM DOX-1,pkCSM DOX-2,ADMETlab DOX,ADMETlab DOX-1,ADMETlab DOX-2
+ADME,BBB penetration,No,No,No,-1.592,-2.289,-2.27,---,---,---
+ADME,CYP1A2 inhibition,No,No,No,No,No,No,---,---,---
+ADME,CYP2C19 inhibition,No,No,No,No,No,No,---,---,---
+ADME,CYP2C9 inhibition,No,No,No,No,No,No,---,---,---
+ADME,CYP2D6 inhibition,No,No,No,No,No,No,---,---,---
+ADME,P-glycoprotein substrate,Yes,No,Yes,Yes,Yes,Yes,+++,++,++
+ADME,CYP3A4 inhibition,No,No,No,No,Yes,Yes,---,---,---
+ADME,P-glycoprotein inhibition,,,,Yes|Yes,Yes|Yes,Yes|Yes,---,---,---
+ADME,CYP3A4 substrate,,,,Yes,Yes,Yes,---,---,---
+Toxicity,hERG blockade,,,,No|Yes,No|Yes,No|Yes,0.169,0.133,0.153
+Toxicity,Ames mutagenicity,,,,No,No,No,0.994,0.998,0.997
+Toxicity,Hepatotoxicity,,,,No,No,No,0.992,0.998,0.998
+Toxicity,Skin sensitisation,,,,No,No,No,1.0,0.997,0.998

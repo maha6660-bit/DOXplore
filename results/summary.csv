@@ -1,0 +1,21 @@
+Section,Comparison,Result
+§3.1,Report structures matching the SDF,3
+§3.2,pkCSM log S range,0.043
+§3.3,"ADME agreement, hERG I or II",18/27 (66.7%)
+§3.3,"Toxicity agreement, hERG I or II",0/12 (0.0%)
+§3.3,"Overall agreement, hERG I or II",18/39 (46.2%)
+§3.3,"ADME agreement, hERG I only",18/27 (66.7%)
+§3.3,"Toxicity agreement, hERG I only",3/12 (25.0%)
+§3.3,"Overall agreement, hERG I only",21/39 (53.8%)
+§3.4,"Reported SI, DOX / DOX-1 / DOX-2",16.45 / 3.32 / >260
+§3.5,"Full S10, Swiss and PPB2",10
+§3.5,"Full S10, Swiss and OriGene",4
+§3.5,"Full S10, PPB2 and OriGene",1 (ABCB1)
+§3.5,"Full S10, All three",1 (ABCB1)
+§3.5,"S11 selection, Swiss and PPB2",0
+§3.5,"S11 selection, Swiss and OriGene",0
+§3.5,"S11 selection, PPB2 and OriGene",1 (ABCB1)
+§3.5,"S11 selection, All three",0
+§4.1,Repeated negative calls for four CYP inhibition endpoints,12
+§4.1,DOX-2 / DOX-1 published SI ratio,>78
+§4.2,Changed cells under hERG I alone,3

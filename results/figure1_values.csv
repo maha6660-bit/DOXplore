@@ -1,0 +1,15 @@
+Property,Source,DOX,DOX-1,DOX-2
+Consensus log P,SwissADME,0.48,1.87,2.33
+ESOL log S,SwissADME,-3.91,-5.85,-6.21
+P-gp substrate,SwissADME,Yes,No,Yes
+Log S,pkCSM,-3.736,-3.693,-3.706
+P-gp substrate,pkCSM,Yes,Yes,Yes
+CYP3A4 inhibitor,pkCSM,No,Yes,Yes
+hERG I inhibitor,pkCSM,No,No,No
+hERG II inhibitor,pkCSM,Yes,Yes,Yes
+Ames mutagenicity,pkCSM,No,No,No
+Log S,ADMETlab 3.0,-3.326,-5.191,-5.614
+Plasma clearance (mL/min/kg),ADMETlab 3.0,14.244,7.663,10.461
+hERG blocker score,ADMETlab 3.0,0.169,0.133,0.153
+Ames mutagenicity score,ADMETlab 3.0,0.994,0.998,0.997
+SR-MMP class,ADMETlab 3.0,+++,+,--

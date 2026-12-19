@@ -1,0 +1,12 @@
+source_row,source_label,accession,symbol,mapping_scope,S12_name_if_matched
+1,Dihydroorotate dehydrogenase,Q02127,DHODH,protein,
+2,Mitochondrial Complex I,P03886,MT-ND1,listed subunit only,
+3,Mitochondrial Complex III,P31930,UQCRC1,listed subunit only,
+4,BCL2 family proteins (BCL2),P10415,BCL2,first protein,
+4,BCL2 family proteins (BCL-XL),Q07817,BCL2L1,"second protein; gene product, not isoform-specific",
+5,AKT1 kinase,P31749,AKT1,protein,
+6,GPX4,P36969,GPX4,protein,
+7,VDAC1,P21796,VDAC1,protein,
+8,SOD2 (MnSOD),P04179,SOD2,protein,
+9,MAPK8/JNK1,P45983,MAPK8,protein,
+10,ABCB1/P-gp,P08183,ABCB1,protein,P-glycoprotein 1

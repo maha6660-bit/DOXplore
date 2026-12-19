@@ -1,0 +1,24 @@
+source,field,compound,exact_report_string,formula,matched_stereocentres,linker_alkene,graph_and_3d_match
+Report DOXplore.docx,SMILES section,DOX,True,C27H29NO11,6,n/a,PASS
+Report DOXplore.docx,SMILES section,DOX-1,True,C38H40N2O14,6,n/a,PASS
+Report DOXplore.docx,SMILES section,DOX-2,True,C40H42N2O14,6,E,PASS
+Handover table,canonical_SMILES,DOX,False,C27H29NO11,6,n/a,PASS
+Handover table,canonical_SMILES,DOX-1,True,C38H40N2O14,6,n/a,PASS
+Handover table,canonical_SMILES,DOX-2,True,C40H42N2O14,6,E,PASS
+pkCSM handover,SMILES row,DOX,True,C27H29NO11,6,n/a,PASS
+pkCSM handover,SMILES row,DOX-1,True,C38H40N2O14,6,n/a,PASS
+pkCSM handover,SMILES row,DOX-2,True,C40H42N2O14,6,E,PASS
+SwissADME handover,Canonical SMILES,DOX,False,C27H29NO11,6,n/a,PASS
+SwissADME handover,Canonical SMILES,DOX-1,False,C38H40N2O14,6,n/a,PASS
+SwissADME handover,Canonical SMILES,DOX-2,False,C40H42N2O14,6,E,PASS
+SwissADME 2026-12-02,Canonical SMILES,DOX,False,C27H29NO11,6,n/a,PASS
+SwissADME 2026-12-02,Canonical SMILES,DOX-1,False,C38H40N2O14,6,n/a,PASS
+SwissADME 2026-12-02,Canonical SMILES,DOX-2,False,C40H42N2O14,6,E,PASS
+ADMETlab 3.0 2026-12-06,raw_smiles,DOX,False,C27H29NO11,6,n/a,PASS
+ADMETlab 3.0 2026-12-06,raw_smiles,DOX-1,True,C38H40N2O14,6,n/a,PASS
+ADMETlab 3.0 2026-12-06,raw_smiles,DOX-2,True,C40H42N2O14,6,E,PASS
+ADMETlab 3.0 2026-12-06,smiles,DOX,False,C27H29NO11,6,n/a,PASS
+ADMETlab 3.0 2026-12-06,smiles,DOX-1,True,C38H40N2O14,6,n/a,PASS
+ADMETlab 3.0 2026-12-06,smiles,DOX-2,True,C40H42N2O14,6,E,PASS
+PubChem CID 31703,Public reference,DOX,True,C27H29NO11,6,n/a,PASS
+"RCSB DM2, OpenEye 1.5.0",Public reference,DOX,False,C27H29NO11,6,n/a,PASS

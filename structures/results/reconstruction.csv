@@ -1,0 +1,7 @@
+parent_form,compound,formula,heavy_atoms,stereocentres,linker_alkene,coordinate_check
+pubchem,DOX,C27H29NO11,39,6,n/a,PASS
+pubchem,DOX-1,C38H40N2O14,54,6,n/a,PASS
+pubchem,DOX-2,C40H42N2O14,56,6,E,PASS
+project,DOX,C27H29NO11,39,6,n/a,PASS
+project,DOX-1,C38H40N2O14,54,6,n/a,PASS
+project,DOX-2,C40H42N2O14,56,6,E,PASS

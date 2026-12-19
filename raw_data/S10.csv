@@ -1,0 +1,101 @@
+No.,Target name,Symbol,Accession,ChEMBL ID,Target class
+1,DNA topoisomerase 2-alpha,TOP2A,P11388,CHEMBL1806,Isomerase
+2,Histone deacetylase 6,HDAC6,Q9UBN7,CHEMBL1865,Eraser
+3,Histone deacetylase 8,HDAC8,Q9BY41,CHEMBL3192,Eraser
+4,Histone deacetylase 1,HDAC1,Q13547,CHEMBL325,Eraser
+5,CDGSH iron-sulfur domain-containing protein 1,CISD1,Q9NZ45,CHEMBL1795168,Unclassified protein
+6,DNA topoisomerase 2-beta,TOP2B,Q02880,CHEMBL3396,Isomerase
+7,Xaa-Pro dipeptidase,PEPD,P12955,CHEMBL4185,Protease
+8,DNA topoisomerase 1,TOP1,P11387,CHEMBL1781,Isomerase
+9,Muscarinic acetylcholine receptor M1,CHRM1,P11229,CHEMBL216,Family A G protein-coupled receptor
+10,72 kDa type IV collagenase,MMP2,P08253,CHEMBL333,Protease
+11,ATP-dependent translocase ABCB1,ABCB1,P08183,CHEMBL4302,Primary active transporter
+12,Tyrosine-protein kinase Fyn,FYN,P06241,CHEMBL1841,Kinase
+13,Receptor tyrosine-protein kinase erbB-2,ERBB2,P04626,CHEMBL1824,Kinase
+14,Aurora kinase A,AURKA,O14965,CHEMBL4722,Kinase
+15,MUS81-ECE1,N/A,P42892 & Q96NY9,CHEMBL5465380,Protease
+16,RAC-alpha serine/threonine-protein kinase,AKT1,P31749,CHEMBL4282,Kinase
+17,Rho-associated protein kinase 2,ROCK2,O75116,CHEMBL2973,Kinase
+18,Son of sevenless homolog 1,SOS1,Q07889,CHEMBL2079846,Unclassified protein
+19,Amine oxidase [flavin-containing] B,MAOB,P27338,CHEMBL2039,Oxidoreductase
+20,Protein kinase C delta type,PRKCD,Q05655,CHEMBL2996,Kinase
+21,Beta-chimaerin,CHN2,P52757,CHEMBL4504,Other cytosolic protein
+22,Neutrophil elastase,ELANE,P08246,CHEMBL248,Protease
+23,Inosine-5'-monophosphate dehydrogenase 2,IMPDH2,P12268,CHEMBL2002,Oxidoreductase
+24,Cystathionine gamma-lyase,CTH,P32929,CHEMBL4295745,Lyase
+25,Delta-type opioid receptor,OPRD1,P41143,CHEMBL236,Family A G protein-coupled receptor
+26,Acetylcholinesterase,ACHE,P22303,CHEMBL220,Hydrolase
+27,Thromboxane-A synthase,TBXAS1,P24557,CHEMBL1835,Cytochrome P450
+28,Mu-type opioid receptor,OPRM1,P35372,CHEMBL233,Family A G protein-coupled receptor
+29,"Myosin light chain kinase, smooth muscle",MYLK,Q15746,CHEMBL2428,Kinase
+30,Histone-lysine N-methyltransferase EZH2,EZH2,Q15910,CHEMBL2189110,Writer
+31,"Indoleamine 2,3-dioxygenase 1",IDO1,P14902,CHEMBL4685,Oxidoreductase
+32,Calmodulin-1,CALM1,P0DP23,CHEMBL6093,Unclassified protein
+33,Bcl-2-like protein 10,BCL2L10,Q9HD36,CHEMBL5988,Unclassified protein
+34,"Thioredoxin, mitochondrial",TXN2,Q99757,CHEMBL2189153,Oxidoreductase
+35,Bcl-2-like protein 2,BCL2L2,Q92843,CHEMBL4677,Other cytosolic protein
+36,Serine palmitoyltransferase small subunit B,SPTSSB,Q8NFR3,CHEMBL6067597,Unclassified protein
+37,Bcl-2-related protein A1,BCL2A1,Q16548,CHEMBL6044,Unclassified protein
+38,Induced myeloid leukemia cell differentiation protein Mcl-1,MCL1,Q07820,CHEMBL4361,Other cytosolic protein
+39,Bcl-2-like protein 1,BCL2L1,Q07817,CHEMBL4625,Other ion channel
+40,Tyrosine-protein phosphatase non-receptor type 1,PTPN1,P18031,CHEMBL335,Phosphatase
+41,Thioredoxin,TXN,P10599,CHEMBL2010624,Oxidoreductase
+42,Apoptosis regulator Bcl-2,BCL2,P10415,CHEMBL4860,Other ion channel
+43,Inhibitor of nuclear factor kappa-B kinase subunit beta,IKBKB,O14920,CHEMBL1991,Kinase
+44,Peptidyl-prolyl cis-trans isomerase FKBP1A,FKBP1A,P62942,CHEMBL1902,Isomerase
+45,CDK7/Cyclin H/MNAT1,N/A,P51946 & P50613 & P51948,CHEMBL3038473,Kinase
+46,Cyclin-dependent kinase 2/cyclin E1,N/A,P24864 & P24941,CHEMBL1907605,Kinase
+47,Cyclin-dependent kinase 1/cyclin B1,N/A,P06493 & P14635,CHEMBL1907602,Kinase
+48,Aldo-keto reductase family 1 member C3,AKR1C3,P42330,CHEMBL4681,Oxidoreductase
+49,Cholinesterase,BCHE,P06276,CHEMBL1914,Hydrolase
+50,Renin,REN,P00797,CHEMBL286,Protease
+51,Monocarboxylate transporter 1,SLC16A1,P53985,CHEMBL4360,Electrochemical transporter
+52,Monocarboxylate transporter 4,SLC16A3,O15427,CHEMBL2073663,Electrochemical transporter
+53,Prostaglandin G/H synthase 2,PTGS2,P35354,CHEMBL230,Oxidoreductase
+54,Somatostatin receptor type 5,SSTR5,P35346,CHEMBL1792,Family A G protein-coupled receptor
+55,Somatostatin receptor type 4,SSTR4,P31391,CHEMBL1853,Family A G protein-coupled receptor
+56,Orexin receptor type 2,HCRTR2,O43614,CHEMBL4792,Family A G protein-coupled receptor
+57,Orexin/Hypocretin receptor type 1,HCRTR1,O43613,CHEMBL5113,Family A G protein-coupled receptor
+58,Telomerase reverse transcriptase,TERT,O14746,CHEMBL2916,Transferase
+59,TCF4-CTNNB1 complex,N/A,P35222 & P15884,CHEMBL3885541,Unclassified protein
+60,Kappa-type opioid receptor,OPRK1,P41145,CHEMBL237,Family A G protein-coupled receptor
+61,Epidermal growth factor receptor,EGFR,P00533,CHEMBL203,Kinase
+62,UDP-N-acetylglucosamine--dolichyl-phosphate N-acetylglucosaminephosphotransferase,DPAGT1,Q9H3H5,CHEMBL4739704,Transferase
+63,Inosine-5'-monophosphate dehydrogenase 1,IMPDH1,P20839,CHEMBL1822,Oxidoreductase
+64,Heparanase,HPSE,Q9Y251,CHEMBL3921,Hydrolase
+65,5-hydroxytryptamine receptor 2A,HTR2A,P28223,CHEMBL224,Family A G protein-coupled receptor
+66,Sterol O-acyltransferase 1,SOAT1,P35610,CHEMBL2782,Transferase
+67,Sterol O-acyltransferase 2,SOAT2,O75908,CHEMBL4465,Transferase
+68,Serine/threonine-protein kinase TBK1,TBK1,Q9UHD2,CHEMBL5408,Kinase
+69,Equilibrative nucleoside transporter 1,SLC29A1,Q99808,CHEMBL1997,Electrochemical transporter
+70,Endothelin-1 receptor,EDNRA,P25101,CHEMBL252,Family A G protein-coupled receptor
+71,Endothelin receptor type B,EDNRB,P24530,CHEMBL1785,Family A G protein-coupled receptor
+72,Egl nine homolog 1,EGLN1,Q9GZT9,CHEMBL5697,Oxidoreductase
+73,Transient receptor potential cation channel subfamily V member 1,TRPV1,Q8NER1,CHEMBL4794,Voltage-gated ion channel
+74,Programmed cell death protein 1/Programmed cell death 1 ligand 1,N/A,Q15116 & Q9NZQ7,CHEMBL4523993,Unclassified protein
+75,Transient receptor potential cation channel subfamily V member 4,TRPV4,Q9HBA0,CHEMBL3119,Voltage-gated ion channel
+76,Tyrosine-protein kinase BTK,BTK,Q06187,CHEMBL5251,Kinase
+77,Ileal sodium/bile acid cotransporter,SLC10A2,Q12908,CHEMBL2778,Electrochemical transporter
+78,GTPase KRas,KRAS,P01116,CHEMBL2189121,Hydrolase
+79,Growth hormone secretagogue receptor type 1,GHSR,Q92847,CHEMBL4616,Family A G protein-coupled receptor
+80,5-hydroxytryptamine receptor 1A,HTR1A,P08908,CHEMBL214,Family A G protein-coupled receptor
+81,Leukotriene C4 synthase,LTC4S,Q16873,CHEMBL1743183,Lyase
+82,Cannabinoid receptor 2,CNR2,P34972,CHEMBL253,Family A G protein-coupled receptor
+83,Cannabinoid receptor 1,CNR1,P21554,CHEMBL218,Family A G protein-coupled receptor
+84,CDK9/cyclin T1,N/A,O60563 & P50750,CHEMBL2111389,Kinase
+85,Voltage-gated inwardly rectifying potassium channel KCNH2,KCNH2,Q12809,CHEMBL240,Voltage-gated ion channel
+86,Substance-P receptor,TACR1,P25103,CHEMBL249,Family A G protein-coupled receptor
+87,Plasma kallikrein,KLKB1,P03952,CHEMBL2000,Protease
+88,Tyrosine-protein kinase JAK1,JAK1,P23458,CHEMBL2835,Kinase
+89,Tyrosine-protein kinase JAK2,JAK2,O60674,CHEMBL2971,Kinase
+90,PI3-kinase p110-alpha/p85-alpha,N/A,P27986 & P42336,CHEMBL2111367,Transferase
+91,Synaptic vesicular amine transporter,SLC18A2,Q05940,CHEMBL1893,Electrochemical transporter
+92,Protein farnesyltransferase,N/A,P49354 & P49356,CHEMBL2094108,Transferase
+93,Estrogen receptor beta,ESR2,Q92731,CHEMBL242,Nuclear receptor
+94,Estrogen receptor,ESR1,P03372,CHEMBL206,Nuclear receptor
+95,Prostacyclin synthase,PTGIS,Q16647,CHEMBL4428,Cytochrome P450
+96,Mitogen-activated protein kinase kinase kinase 7,MAP3K7,O43318,CHEMBL5776,Kinase
+97,"Phosphatidylinositol 4,5-bisphosphate 3-kinase catalytic subunit alpha isoform",PIK3CA,P42336,CHEMBL4005,Transferase
+98,Beta-secretase 1,BACE1,P56817,CHEMBL4822,Protease
+99,Polyunsaturated fatty acid 5-lipoxygenase,ALOX5,P09917,CHEMBL215,Oxidoreductase
+100,Vascular endothelial growth factor receptor 2,KDR,P35968,CHEMBL279,Kinase

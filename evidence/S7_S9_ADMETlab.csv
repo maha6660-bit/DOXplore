@@ -1,0 +1,120 @@
+Endpoint,DOX,DOX_confidence,DOX-1,DOX-1_confidence,DOX-2,DOX-2_confidence
+Molecular Weight (MW),543.17,,748.25,,774.26,
+Volume,516.727,,716.691,,748.647,
+Density,1.051,,1.044,,1.034,
+nHA,12.0,,16.0,,16.0,
+nHD,7.0,,6.0,,6.0,
+nRot,5.0,,8.0,,9.0,
+nRing,5.0,,7.0,,7.0,
+MaxRing,18.0,,18.0,,18.0,
+nHet,12.0,,16.0,,16.0,
+fChar,0.0,,0.0,,0.0,
+nRig,30.0,,42.0,,43.0,
+Flexibility,0.167,,0.19,,0.209,
+Stereo Centers,6.0,,6.0,,6.0,
+TPSA,206.07,,240.5,,240.5,
+logS,-3.326,,-5.191,,-5.614,
+logP,1.208,,2.414,,2.594,
+logD7.4,1.716,,2.448,,2.527,
+pka (Acid),7.318,,7.794,,8.17,
+pka (Base),5.133,,3.636,,3.53,
+Melting point,222.234,,210.313,,219.062,
+Boiling point,314.621,,327.805,,337.043,
+QED,0.235,poor,0.148,poor,0.111,poor
+SAscore,Easy,excellent,Easy,excellent,Easy,excellent
+GASA,Hard,poor,Hard,poor,Hard,poor
+Fsp 3,0.444,excellent,0.447,excellent,0.425,excellent
+MCE-18,121.154,excellent,166.6,excellent,165.912,excellent
+NPscore,1.811,,1.178,,1.331,
+Lipinski Rule,Rejected,poor,Rejected,poor,Rejected,poor
+Pfizer Rule,Accepted,excellent,Accepted,excellent,Accepted,excellent
+GSK Rule,Rejected,poor,Rejected,poor,Rejected,poor
+GoldenTriangle,Rejected,poor,Rejected,poor,Rejected,poor
+PAINS,1,,1,,1,
+Alarm_NMR Rule,2,,2,,3,
+BMS Rule,0,,0,,0,
+Chelating Rule,0,,0,,0,
+Colloidal aggregators,0.539,poor,0.215,excellent,0.62,poor
+FLuc inhibitors,0.023,excellent,0.044,excellent,0.329,excellent
+Blue fluorescence,0.298,excellent,0.353,excellent,0.387,excellent
+Green fluorescence,0.938,poor,0.982,poor,0.991,poor
+Reactive compounds,0.009,excellent,0.001,excellent,0.001,excellent
+Promiscuous compounds,0.969,poor,0.914,poor,0.931,poor
+Caco-2 Permeability,-6.77,poor,-6.171,poor,-6.014,poor
+MDCK Permeability (cm/s),4.419e-06,excellent,9.075e-06,excellent,8.452e-06,excellent
+PAMPA,+++,excellent,+++,excellent,+++,excellent
+Pgp inhibitor,---,excellent,---,excellent,---,excellent
+Pgp substrate,+++,poor,++,poor,++,poor
+HIA,+++,poor,--,excellent,+,medium
+F20%,+++,poor,++,poor,+++,poor
+F30%,+++,poor,+++,poor,+++,poor
+F50%,+++,poor,+++,poor,+++,poor
+PPB,76.4%,excellent,85.4%,excellent,88.2%,excellent
+VDss (L/kg),34.282,poor,33.052,poor,4.618,excellent
+BBB,---,excellent,---,excellent,---,excellent
+Fu,23.7%,excellent,14.7%,excellent,10.4%,excellent
+OATP1B1 inhibitor,++,poor,+++,poor,+++,poor
+OATP1B3 inhibitor,+++,poor,+++,poor,+++,poor
+BCRP inhibitor,---,excellent,---,excellent,---,excellent
+MRP1 inhibitor,+++,poor,+++,poor,+++,poor
+BSEP inhibitor,---,excellent,+,medium,+++,poor
+CYP1A2 inhibitor,---,,---,,---,
+CYP1A2 substrate,---,,---,,---,
+CYP2C19 inhibitor,---,,---,,---,
+CYP2C19 substrate,---,,---,,---,
+CYP2C9 inhibitor,---,,---,,---,
+CYP2C9 substrate,---,,---,,---,
+CYP2D6 inhibitor,---,,---,,---,
+CYP2D6 substrate,---,,---,,---,
+CYP3A4 inhibitor,---,,---,,---,
+CYP3A4 substrate,---,,---,,---,
+CYP2B6 inhibitor,+++,,--,,+++,
+CYP2B6 substrate,---,,---,,---,
+CYP2C8 inhibitor,---,,++,,+++,
+HLM Stability,---,excellent,++,poor,+++,poor
+CL plasma,14.244,medium,7.663,medium,10.461,medium
+T1/2,3.774,,4.196,,3.526,
+Aquatic Toxicity Rule,2,,2,,4,
+Genotoxic Carcinogenicity Mutagenicity Rule,1,,1,,1,
+NonGenotoxic Carcinogenicity Rule,1,,1,,2,
+Skin Sensitization Rule,8,,9,,12,
+Acute Toxicity Rule,0,,0,,0,
+NonBiodegradable,3,,4,,4,
+SureChEMBL Rule,0,,0,,0,
+FAF-Drugs4 Rule,3,,3,,5,
+hERG Blockers,0.169,excellent,0.133,excellent,0.153,excellent
+hERG Blockers (10um),0.259,excellent,0.163,excellent,0.138,excellent
+DILI,0.998,poor,1.0,poor,1.0,poor
+AMES Toxicity,0.994,poor,0.998,poor,0.997,poor
+Rat Oral Acute Toxicity,0.94,poor,0.973,poor,0.961,poor
+FDAMDD,0.998,poor,0.995,poor,0.997,poor
+Skin Sensitization,1.0,poor,0.997,poor,0.998,poor
+Carcinogenicity,0.976,poor,0.999,poor,0.998,poor
+Eye Corrosion,0.0,excellent,0.0,excellent,0.0,excellent
+Eye Irritation,0.002,excellent,0.0,excellent,0.0,excellent
+Respiratory,0.975,poor,0.986,poor,0.986,poor
+Human Hepatotoxicity,0.992,poor,0.998,poor,0.998,poor
+Drug-induced Nephrotoxicity,0.99,poor,0.927,poor,0.91,poor
+Drug-induced Neurotoxicity,0.641,medium,0.045,excellent,0.072,excellent
+Ototoxicity,0.989,poor,0.997,poor,0.995,poor
+Hematotoxicity,0.918,poor,0.9,poor,0.866,poor
+Genotoxicity,1.0,poor,1.0,poor,1.0,poor
+RPMI-8226 Immunitoxicity,0.874,poor,0.572,medium,0.627,medium
+A549 Cytotoxicity,1.0,poor,0.999,poor,0.999,poor
+Hek293 Cytotoxicity,0.971,poor,0.971,poor,0.977,poor
+BCF,0.535,,0.436,,0.511,
+IGC50,3.341,,3.331,,3.373,
+LC50DM,5.072,,5.289,,5.337,
+LC50FM,4.281,,4.392,,4.492,
+NR-AhR,---,excellent,---,excellent,---,excellent
+NR-AR,--,excellent,---,excellent,---,excellent
+NR-AR-LBD,+++,poor,-,medium,-,medium
+NR-Aromatase,+++,poor,+++,poor,++,poor
+NR-ER,+++,poor,+++,poor,+++,poor
+NR-ER-LBD,+,medium,---,excellent,---,excellent
+NR-PPAR-gamma,---,excellent,---,excellent,---,excellent
+SR-ARE,++,poor,++,poor,++,poor
+SR-ATAD5,+++,poor,+++,poor,+++,poor
+SR-HSE,---,excellent,---,excellent,---,excellent
+SR-MMP,+++,poor,+,medium,--,excellent
+SR-p53,+++,poor,+++,poor,+++,poor

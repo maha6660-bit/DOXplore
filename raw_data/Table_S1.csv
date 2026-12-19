@@ -1,0 +1,48 @@
+Property,DOX-2,DOX-1,DOX
+Formula,C40H42N2O14,C38H40N2O14,C27H29NO11
+MW (g/mol),774.77,748.73,543.52
+#Heavy atoms,56,54,39
+#Aromatic heavy atoms,18,18,12
+Fraction Csp3,0.42,0.45,0.44
+#Rotatable bonds,9,8,5
+#H-bond acceptors,15,15,12
+#H-bond donors,6,6,6
+MR,195.02,185.31,132.66
+TPSA (Å²),240.5,240.5,206.07
+iLOGP,4.93,4.02,2.37
+XLOGP3,3.05,2.62,1.27
+WLOGP,1.64,1.34,-0.32
+MLOGP,-1.95,-1.96,-2.1
+Silicos-IT Log P,3.99,3.33,1.17
+Consensus Log P,2.33,1.87,0.48
+ESOL Log S,-6.21,-5.85,-3.91
+ESOL Solubility (mg/ml),0.000479,0.00105,0.0672
+ESOL Solubility (mol/l),6.18e-07,1.41e-06,1.24e-04
+ESOL Class,Poorly soluble,Moderately soluble,Soluble
+Ali Log S,-7.77,-7.32,-5.2
+Ali Solubility (mg/ml),1.33e-05,3.58e-05,3.46e-03
+Ali Solubility (mol/l),1.71e-08,4.78e-08,6.36e-06
+Ali Class,Poorly soluble,Poorly soluble,Moderately soluble
+Silicos-IT LogSw,-6.91,-6.86,-3.46
+Silicos-IT Solubility (mg/ml),9.53e-05,0.000103,1.87e-01
+Silicos-IT Solubility (mol/l),1.23e-07,1.38e-07,3.44e-04
+Silicos-IT class,Poorly soluble,Poorly soluble,Soluble
+GI absorption,Low,Low,Low
+BBB permeant,No,No,No
+P-gp substrate,Yes,No,Yes
+CYP1A2 inhibitor,No,No,No
+CYP2C19 inhibitor,No,No,No
+CYP2C9 inhibitor,No,No,No
+CYP2D6 inhibitor,No,No,No
+CYP3A4 inhibitor,No,No,No
+log Kp (cm/s),-8.86,-9.01,-8.71
+Lipinski #violations,3,3,3
+Ghose #violations,3,3,2
+Veber #violations,1,1,1
+Egan #violations,1,1,1
+Muegge #violations,4,4,3
+Bioavailability Score,0.17,0.17,0.17
+PAINS #alerts,1,1,1
+Brenk #alerts,2,1,1
+Leadlikeness #violations,2,2,1
+Synthetic Accessibility,7.08,6.76,5.81

@@ -1,0 +1,79 @@
+hERG rule,Endpoint,Compound,SwissADME,pkCSM,ADMETlab,Unanimous outcome
+I or II,BBB penetration,DOX,No,No,No,No
+I or II,BBB penetration,DOX-1,No,No,No,No
+I or II,BBB penetration,DOX-2,No,No,No,No
+I or II,CYP1A2 inhibition,DOX,No,No,No,No
+I or II,CYP1A2 inhibition,DOX-1,No,No,No,No
+I or II,CYP1A2 inhibition,DOX-2,No,No,No,No
+I or II,CYP2C19 inhibition,DOX,No,No,No,No
+I or II,CYP2C19 inhibition,DOX-1,No,No,No,No
+I or II,CYP2C19 inhibition,DOX-2,No,No,No,No
+I or II,CYP2C9 inhibition,DOX,No,No,No,No
+I or II,CYP2C9 inhibition,DOX-1,No,No,No,No
+I or II,CYP2C9 inhibition,DOX-2,No,No,No,No
+I or II,CYP2D6 inhibition,DOX,No,No,No,No
+I or II,CYP2D6 inhibition,DOX-1,No,No,No,No
+I or II,CYP2D6 inhibition,DOX-2,No,No,No,No
+I or II,P-glycoprotein substrate,DOX,Yes,Yes,Yes,Yes
+I or II,P-glycoprotein substrate,DOX-1,No,Yes,Yes,Split
+I or II,P-glycoprotein substrate,DOX-2,Yes,Yes,Yes,Yes
+I or II,CYP3A4 inhibition,DOX,No,No,No,No
+I or II,CYP3A4 inhibition,DOX-1,No,Yes,No,Split
+I or II,CYP3A4 inhibition,DOX-2,No,Yes,No,Split
+I or II,P-glycoprotein inhibition,DOX,,Yes,No,Split
+I or II,P-glycoprotein inhibition,DOX-1,,Yes,No,Split
+I or II,P-glycoprotein inhibition,DOX-2,,Yes,No,Split
+I or II,CYP3A4 substrate,DOX,,Yes,No,Split
+I or II,CYP3A4 substrate,DOX-1,,Yes,No,Split
+I or II,CYP3A4 substrate,DOX-2,,Yes,No,Split
+I or II,hERG blockade,DOX,,Yes,No,Split
+I or II,hERG blockade,DOX-1,,Yes,No,Split
+I or II,hERG blockade,DOX-2,,Yes,No,Split
+I or II,Ames mutagenicity,DOX,,No,Yes,Split
+I or II,Ames mutagenicity,DOX-1,,No,Yes,Split
+I or II,Ames mutagenicity,DOX-2,,No,Yes,Split
+I or II,Hepatotoxicity,DOX,,No,Yes,Split
+I or II,Hepatotoxicity,DOX-1,,No,Yes,Split
+I or II,Hepatotoxicity,DOX-2,,No,Yes,Split
+I or II,Skin sensitisation,DOX,,No,Yes,Split
+I or II,Skin sensitisation,DOX-1,,No,Yes,Split
+I or II,Skin sensitisation,DOX-2,,No,Yes,Split
+I only,BBB penetration,DOX,No,No,No,No
+I only,BBB penetration,DOX-1,No,No,No,No
+I only,BBB penetration,DOX-2,No,No,No,No
+I only,CYP1A2 inhibition,DOX,No,No,No,No
+I only,CYP1A2 inhibition,DOX-1,No,No,No,No
+I only,CYP1A2 inhibition,DOX-2,No,No,No,No
+I only,CYP2C19 inhibition,DOX,No,No,No,No
+I only,CYP2C19 inhibition,DOX-1,No,No,No,No
+I only,CYP2C19 inhibition,DOX-2,No,No,No,No
+I only,CYP2C9 inhibition,DOX,No,No,No,No
+I only,CYP2C9 inhibition,DOX-1,No,No,No,No
+I only,CYP2C9 inhibition,DOX-2,No,No,No,No
+I only,CYP2D6 inhibition,DOX,No,No,No,No
+I only,CYP2D6 inhibition,DOX-1,No,No,No,No
+I only,CYP2D6 inhibition,DOX-2,No,No,No,No
+I only,P-glycoprotein substrate,DOX,Yes,Yes,Yes,Yes
+I only,P-glycoprotein substrate,DOX-1,No,Yes,Yes,Split
+I only,P-glycoprotein substrate,DOX-2,Yes,Yes,Yes,Yes
+I only,CYP3A4 inhibition,DOX,No,No,No,No
+I only,CYP3A4 inhibition,DOX-1,No,Yes,No,Split
+I only,CYP3A4 inhibition,DOX-2,No,Yes,No,Split
+I only,P-glycoprotein inhibition,DOX,,Yes,No,Split
+I only,P-glycoprotein inhibition,DOX-1,,Yes,No,Split
+I only,P-glycoprotein inhibition,DOX-2,,Yes,No,Split
+I only,CYP3A4 substrate,DOX,,Yes,No,Split
+I only,CYP3A4 substrate,DOX-1,,Yes,No,Split
+I only,CYP3A4 substrate,DOX-2,,Yes,No,Split
+I only,hERG blockade,DOX,,No,No,No
+I only,hERG blockade,DOX-1,,No,No,No
+I only,hERG blockade,DOX-2,,No,No,No
+I only,Ames mutagenicity,DOX,,No,Yes,Split
+I only,Ames mutagenicity,DOX-1,,No,Yes,Split
+I only,Ames mutagenicity,DOX-2,,No,Yes,Split
+I only,Hepatotoxicity,DOX,,No,Yes,Split
+I only,Hepatotoxicity,DOX-1,,No,Yes,Split
+I only,Hepatotoxicity,DOX-2,,No,Yes,Split
+I only,Skin sensitisation,DOX,,No,Yes,Split
+I only,Skin sensitisation,DOX-1,,No,Yes,Split
+I only,Skin sensitisation,DOX-2,,No,Yes,Split

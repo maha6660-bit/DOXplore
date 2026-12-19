@@ -1,0 +1,9 @@
+Swiss scope,Comparison,Count,Symbols
+Full S10,Swiss and PPB2,10,HDAC1 | CHRM1 | MMP2 | ABCB1 | ERBB2 | AURKA | ACHE | BCHE | HCRTR1 | KCNH2
+Full S10,Swiss and OriGene,4,BCL2 | BCL2L1 | AKT1 | ABCB1
+Full S10,PPB2 and OriGene,1,ABCB1
+Full S10,All three,1,ABCB1
+S11 selection,Swiss and PPB2,0,
+S11 selection,Swiss and OriGene,0,
+S11 selection,PPB2 and OriGene,1,ABCB1
+S11 selection,All three,0,

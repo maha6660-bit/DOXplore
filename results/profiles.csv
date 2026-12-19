@@ -1,0 +1,12 @@
+Platform,Property,DOX,DOX-1,DOX-2
+SwissADME,MW (g/mol),543.52,748.73,774.77
+SwissADME,TPSA (Å²),206.07,240.5,240.5
+SwissADME,Consensus log P,0.48,1.87,2.33
+pkCSM,Log P,0.0013,1.82112,2.22072
+ADMETlab 3.0,Log P,1.208,2.414,2.594
+pkCSM,Total clearance (log10 mL/min/kg),0.981,-0.531,-0.543
+pkCSM,Total clearance (mL/min/kg),9.572,0.294,0.286
+ADMETlab 3.0,Plasma clearance (mL/min/kg),14.244,7.663,10.461
+ADMETlab 3.0,T1/2 (h),3.774,4.196,3.526
+ADMETlab 3.0,BSEP inhibitor,---,+,+++
+ADMETlab 3.0,SR-MMP,+++,+,--

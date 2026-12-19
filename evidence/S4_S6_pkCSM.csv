@@ -1,0 +1,37 @@
+Section,Endpoint,DOX,DOX-1,DOX-2
+Descriptor,Molecular Weight,543.525,748.738,774.776
+Descriptor,LogP,0.0013,1.82112,2.22072
+Descriptor,#Rotatable Bonds,5,7,8
+Descriptor,#Acceptors,12,15,15
+Descriptor,#Donors,6,6,6
+Descriptor,Surface Area,222.081,308.141,320.181
+Absorption,Water solubility,-3.736,-3.693,-3.706
+Absorption,Caco2 permeability,-0.397,-0.568,-0.525
+Absorption,Intestinal absorption (human),55.781,62.046,62.085
+Absorption,Skin Permeability,-2.826,-2.738,-2.737
+Absorption,P-glycoprotein substrate,Yes,Yes,Yes
+Absorption,P-glycoprotein I inhibitor,Yes,Yes,Yes
+Absorption,P-glycoprotein II inhibitor,Yes,Yes,Yes
+Distribution,VDss (human),-0.723,-1.422,-1.372
+Distribution,Fraction unbound (human),0.414,0.215,0.191
+Distribution,BBB permeability,-1.592,-2.289,-2.27
+Distribution,CNS permeability,-4.07,-4.162,-4.116
+Metabolism,CYP2D6 substrate,No,No,No
+Metabolism,CYP3A4 substrate,Yes,Yes,Yes
+Metabolism,CYP1A2 inhibitor,No,No,No
+Metabolism,CYP2C19 inhibitor,No,No,No
+Metabolism,CYP2C9 inhibitor,No,No,No
+Metabolism,CYP2D6 inhibitor,No,No,No
+Metabolism,CYP3A4 inhibitor,No,Yes,Yes
+Excretion,Total Clearance,0.981,-0.531,-0.543
+Excretion,Renal OCT2 substrate,No,No,No
+Toxicity,AMES toxicity,No,No,No
+Toxicity,Max. tolerated dose (human),-0.084,-0.309,-0.299
+Toxicity,hERG I inhibitor,No,No,No
+Toxicity,hERG II inhibitor,Yes,Yes,Yes
+Toxicity,Oral Rat Acute Toxicity (LD50),1.793,1.93,1.902
+Toxicity,Oral Rat Chronic Toxicity (LOAEL),2.133,2.224,2.406
+Toxicity,Hepatotoxicity,No,No,No
+Toxicity,Skin Sensitisation,No,No,No
+Toxicity,T.Pyriformis toxicity,0.286,0.285,0.285
+Toxicity,Minnow toxicity,2.736,2.234,1.742

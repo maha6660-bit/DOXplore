@@ -1,0 +1,11 @@
+Target Name,UniProt ID,Method(s) Supporting,Predicted Affinity,Confidence Score,Biological Role
+Dihydroorotate dehydrogenase (DHODH),Q02127,"Ligand-based, ML, Docking",High,High,"Mitochondrial redox, ferroptosis suppression"
+Mitochondrial Complex I,P03886,"Docking, Consensus",Moderate-High,High,"ETC, ROS production, apoptosis regulation"
+Mitochondrial Complex III,P31930,"Docking, Consensus",Moderate-High,High,"ETC, ROS production, apoptosis regulation"
+"BCL2 family proteins (BCL2, BCL-XL)","P10415, Q07817","Ligand-based, Docking",Moderate,Moderate-High,Mitochondrial apoptosis regulation
+AKT1 kinase,P31749,"Ligand-based, ML, Docking",Moderate,Moderate-High,"Cytosolic kinase, cell survival, apoptosis"
+GPX4,P36969,"Ligand-based, Docking",Moderate,Moderate,"Antioxidant, ferroptosis suppression"
+VDAC1,P21796,"Docking, Ligand-based",Moderate,Moderate,"Mitochondrial permeability, apoptosis"
+SOD2 (MnSOD),P04179,"Ligand-based, Docking",Moderate,Moderate,"Antioxidant, mitochondrial ROS defense"
+MAPK8/JNK1,P45983,"Ligand-based, ML",Moderate,Moderate,"Apoptosis, stress signaling"
+ABCB1/P-gp,P08183,"Ligand-based, ML",Low-Moderate,Moderate,"Drug efflux, resistance"
